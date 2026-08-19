@@ -49,6 +49,12 @@
         "projectId": "890265a8-3541-480a-97b1-5433065efa9c"
       }
     },
-    "owner": "manish-sahu-organization"
+    "owner": "manish-sahu-organization",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/890265a8-3541-480a-97b1-5433065efa9c"
+    }
   }
 }
