@@ -65,6 +65,26 @@ export default function BiscuitCameraCarouselScreen() {
               enjoy taking photos in a slower, more playful way.
             </Text>
 
+            <Text selectable style={styles.paragraph}>
+              This app is my love letter to color, light, and the small joys of everyday life. I
+              made it for anyone who wants to play with mood and layout.
+            </Text>
+
+            <Text selectable style={styles.paragraph}>
+              I hope this app inspires you to notice colors more, experiment with framing, and
+              enjoy taking photos in a slower, more playful way.
+            </Text>
+
+            <Text selectable style={styles.paragraph}>
+              This app is my love letter to color, light, and the small joys of everyday life. I
+              made it for anyone who wants to play with mood and layout.
+            </Text>
+
+            <Text selectable style={styles.paragraph}>
+              I hope this app inspires you to notice colors more, experiment with framing, and
+              enjoy taking photos in a slower, more playful way.
+            </Text>
+
             <Text selectable style={styles.privacy}>
               We don&apos;t collect any personal data.
             </Text>

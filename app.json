@@ -1,15 +1,18 @@
 {
   "expo": {
-    "name": "react-native-animations",
-    "slug": "react-native-animations",
+    "name": "RN Animations",
+    "slug": "rn-animations",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "reactnativeanimations",
+    "scheme": "rnanimations",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.msahu2595.reactnativeanimations"
+      "bundleIdentifier": "com.manishsahu.rnanimations",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +22,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.msahu2595.reactnativeanimations"
+      "package": "com.manishsahu.rnanimations"
     },
     "web": {
       "output": "static",
@@ -39,6 +42,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "890265a8-3541-480a-97b1-5433065efa9c"
+      }
+    },
+    "owner": "manish-sahu-organization"
   }
 }
