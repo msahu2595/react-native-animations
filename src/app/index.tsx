@@ -1,9 +1,10 @@
 import { router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
 export default function AnimationGalleryScreen() {
+  const insets = useSafeAreaInsets();
   return (
     <View style={styles.screen}>
       <StatusBar style="light" />
@@ -31,6 +32,9 @@ export default function AnimationGalleryScreen() {
             </Text>
           </Pressable>
         </ScrollView>
+        <View style={[styles.footer, { bottom: Platform.OS === 'ios' ? 0 : insets.bottom }]}>
+          <Text style={styles.footerText}>Made with ❤️</Text>
+        </View>
       </SafeAreaView>
     </View>
   );
@@ -68,7 +72,20 @@ const styles = StyleSheet.create({
   },
   list: {
     paddingHorizontal: 20,
-    paddingBottom: 32,
+    paddingBottom: 96,
+  },
+  footer: {
+    position: 'absolute',
+    right: 0,
+    left: 0,
+    alignItems: 'center',
+    paddingVertical: 18,
+    backgroundColor: '#050505',
+  },
+  footerText: {
+    color: '#9c968e',
+    fontSize: 13,
+    fontWeight: '600',
   },
   card: {
     minHeight: 112,
