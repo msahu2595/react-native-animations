@@ -31,6 +31,22 @@ export default function AnimationGalleryScreen() {
               →
             </Text>
           </Pressable>
+
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Open Runbuds hold to end run animation"
+            onPress={() => router.navigate('/runbuds-hold-to-end-run')}
+            style={({ pressed }) => [styles.card, pressed && styles.cardPressed]}>
+            <View style={styles.cardCopy}>
+              <Text style={styles.cardTitle}>Runbuds Hold To End Run</Text>
+              <Text style={styles.cardDescription}>
+                Press-and-hold confirmation button with a radial fill, haptics, and a checkmark morph.
+              </Text>
+            </View>
+            <Text aria-hidden style={styles.arrow}>
+              →
+            </Text>
+          </Pressable>
         </ScrollView>
         <View style={[styles.footer, { bottom: Platform.OS === 'ios' ? 0 : insets.bottom }]}>
           <Text style={styles.footerText}>Made with ❤️</Text>
@@ -98,6 +114,7 @@ const styles = StyleSheet.create({
     borderRadius: 22,
     borderCurve: 'continuous',
     backgroundColor: '#171614',
+    marginBottom: 16,
   },
   cardPressed: {
     opacity: 0.72,
